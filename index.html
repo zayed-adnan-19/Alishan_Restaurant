@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alishan~Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo"><span>Alishan</span>Restaurant</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="menu-toggle">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+    <h2>Fast. Fresh. Fantastic.</h2>
+      <p>Serving happiness in every bite 🍔</p>
+      <a href="#order" class="btn">Order Now 🍟</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <h2>🔥 Our Best Sellers</h2>
+    <div class="menu-items">
+      <div class="card fade">
+        <img src="Picture/Burger.avif" alt="Burger" />
+        <h3>Beef Burger Deluxe</h3>
+        <p>Juicy beef patty with cheese & spicy mayo.</p>
+      </div>
+      <div class="card fade">
+        <img src="Picture/veg-cheese-burst-pizza.avif" alt="Pizza" />
+        <h3>Cheese Burst Pizza</h3>
+        <p>Loaded with mozzarella & crispy crust.</p>
+      </div>
+      <div class="card fade">
+        <img src="Picture/French Fry.jpeg" alt="Fries" />
+        <h3>Spicy French Fries</h3>
+        <p>Crispy golden fries with secret seasoning.</p>
+      </div>
+      <div class="card fade">
+        <img src="Picture/Choco_Shake.jpg" alt="Shake" />
+        <h3>Choco Shake</h3>
+        <p>Thick, creamy, and rich in chocolate flavor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
+    <h2>⭐ What Our Customers Say</h2>
+    <div class="review-cards">
+      <div class="review fade">
+        <p>"Best burger in town! Super juicy and fresh."</p>
+        <h4>- Adnan, Sherpur</h4>
+      </div>
+      <div class="review fade">
+        <p>"Pizza was just amazing. Crust so perfect!"</p>
+        <h4>- Mahi, Badda</h4>
+      </div>
+      <div class="review fade">
+        <p>"Loved the fries and shakes combo! Highly recommend."</p>
+        <h4>- Samiya, Badda</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="order">
+    <h2>🍔 Place Your Order</h2>
+    <form id="orderForm" class="fade">
+      <input type="text" placeholder="Your Name" required />
+      <input type="text" placeholder="Your Phone" required />
+      <select required>
+        <option value="">Select Your Item</option>
+        <option>Burger</option>
+        <option>Pizza</option>
+        <option>French Fries</option>
+        <option>Choco Shake</option>
+      </select>
+      <textarea placeholder="Your Address" rows="3" required></textarea>
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>📞 Contact Us</h2>
+    <p>Email: alishanrestaurant@foodie.com</p>
+    <p>Phone: +880 1234 567890</p>
+    <p>Location: Banani, Dhaka</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Alishan~Restaurant</p>
+    <p>All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/facebook-new.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/instagram-new.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/twitter.png" alt="Twitter" /></a>
+    </div>
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
